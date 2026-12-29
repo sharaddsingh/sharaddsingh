@@ -4919,7 +4919,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#26a641"
+            fill="#006d32"
             opacity="0"
         >
             <title>
@@ -5015,7 +5015,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -5351,7 +5351,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#26a641"
+            fill="#006d32"
             opacity="0"
         >
             <title>
@@ -5375,7 +5375,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -5807,7 +5807,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -5951,7 +5951,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#39d353"
+            fill="#26a641"
             opacity="0"
         >
             <title>
@@ -5999,7 +5999,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#39d353"
+            fill="#26a641"
             opacity="0"
         >
             <title>
@@ -6815,7 +6815,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#26a641"
+            fill="#006d32"
             opacity="0"
         >
             <title>
@@ -7031,7 +7031,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -7055,7 +7055,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#26a641"
+            fill="#006d32"
             opacity="0"
         >
             <title>
@@ -7367,7 +7367,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -7655,7 +7655,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -7703,7 +7703,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -7871,7 +7871,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -7967,7 +7967,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -8111,7 +8111,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -8303,7 +8303,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#26a641"
+            fill="#006d32"
             opacity="0"
         >
             <title>
@@ -8375,7 +8375,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#26a641"
+            fill="#006d32"
             opacity="0"
         >
             <title>
@@ -8447,7 +8447,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -8543,7 +8543,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -8567,7 +8567,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -8615,7 +8615,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#006d32"
+            fill="#0e4429"
             opacity="0"
         >
             <title>
@@ -8639,7 +8639,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#39d353"
+            fill="#26a641"
             opacity="0"
         >
             <title>
@@ -8687,7 +8687,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#39d353"
+            fill="#26a641"
             opacity="0"
         >
             <title>
@@ -8759,7 +8759,7 @@
             width="10"
             height="10"
             rx="2"
-            fill="#39d353"
+            fill="#26a641"
             opacity="0"
         >
             <title>
@@ -8783,11 +8783,11 @@
             width="10"
             height="10"
             rx="2"
-            fill="#161b22"
+            fill="#39d353"
             opacity="0"
         >
             <title>
-                2026-12-28: 0 contributions
+                2026-12-28: 8 contributions
             </title>
 
             <animate
@@ -8795,6 +8795,30 @@
                 from="0"
                 to="1"
                 begin="5.475s"
+                dur="0.25s"
+                fill="freeze"
+            />
+        </rect>
+        
+
+        <rect
+            x="716"
+            y="41"
+            width="10"
+            height="10"
+            rx="2"
+            fill="#161b22"
+            opacity="0"
+        >
+            <title>
+                2026-12-29: 0 contributions
+            </title>
+
+            <animate
+                attributeName="opacity"
+                from="0"
+                to="1"
+                begin="5.490s"
                 dur="0.25s"
                 fill="freeze"
             />
